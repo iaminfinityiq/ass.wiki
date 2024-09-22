@@ -1,2 +1,2 @@
-The chugjug command is used to load a value to the register. The order of the registers starts from 0 and ends in n-1 (where n is the amount of registers).
+The `chugjug` command is used to load a value to the register. The order of the registers starts from 0 and ends in n-1 (where n is the amount of registers).
 For example: `chugjug 0 25` loads a `25` to register 0 and `chugjug 5 24` loads a `24` to register 5.
