@@ -1,1 +1,1 @@
-The `grounded` statement is the same as `halt` in computer science term, which is used to stop the program. You don't need it to actually stop the program but it is useful for conditional statements as code can also be ran and written below the `grounded` statement.
+The `grounded` instruction is the same as `halt` in computer science term, which is used to stop the program. You don't need it to actually stop the program but it is useful for conditional statements as code can also be ran and written below the `grounded` statement.
